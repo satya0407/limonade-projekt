@@ -1,0 +1,5 @@
+Hagyományos,Citromlé:10:ml/dl,Cukor:10:g/dl,400
+Epres,Eper:15:ml/dl,Citromlé:10:ml/dl,Cukor:8:g/dl,500
+Almás,Alma:15:ml/dl,Citromlé:10:ml/dl,Cukor:8:g/dl,500
+Gyömbéres,Gyömbér:15:ml/dl,Citromlé:10:ml/dl,Cukor:10:g/dl,600
+Bodzás,Bodza:20 ml\dl,Citromlé:17 ml\dl,Cukor:9 g\dl,600
