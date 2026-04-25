@@ -1,7 +1,8 @@
-Citromlé,49.9
-Cukor,49.92
+Citromlé,54.8
+Cukor,49.82
 Eper,49.85
 Alma,60.0
 Gyömbér,50.0
-Bodza,50
-pénz, 100000
+Bodza,50.0
+Mangó,50
+pénz, 99000
